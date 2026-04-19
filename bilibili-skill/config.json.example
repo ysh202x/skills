@@ -1,0 +1,8 @@
+{
+  "_comment": "whisper_mode: api|local|disabled。local 时 whisper_backend: faster（faster-whisper，推荐）| openai（openai-whisper）。省略 backend 则已安装 faster-whisper 时优先用它。whisper_model: faster 用 base/small/medium/large-v3 等；openai 用 tiny/base/turbo 等。",
+  "whisper_mode": "local",
+  "whisper_backend": "faster",
+  "openai_api_key": "",
+  "whisper_model": "base",
+  "language": "zh"
+}
